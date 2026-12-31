@@ -1,0 +1,23 @@
+# Fidelity of a shallow quantum shift
+
+How closely can a shallow circuit translate a completely full ring?
+
+Move every block boundary left by one site per layer. The trace becomes a cycle of
+matrices whose norms are fixed or bounded by local unitarity. At equality their singular
+spaces reveal what must flow through each cut.
+
+Each layer consists of disjoint nearest-neighbor gates. No auxiliary rail or measurement
+is available. For other ring sizes the ceiling and floor of the block count give separate
+bounds.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [Moving boundaries and the trace bound](science/contraction.md)
+- [Why every optimizer has a backward shift](science/equality.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Compare the cyclic contraction with direct traces and exhaust small swap circuits.
